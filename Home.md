@@ -1,0 +1,1 @@
+Welcome to the sublime-view-in-browser wiki!
