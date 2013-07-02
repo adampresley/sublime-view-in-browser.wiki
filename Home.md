@@ -3,3 +3,4 @@ Welcome to the View In Browser wiki. [View In Browser](http://adampresley.github
 ### Table of Contents
 * [Getting Started](wiki/Getting-Started)
 * [Configuring Browsers](wiki/Configuring-Browsers)
+* [Viewing on a Local Server](wiki/Viewing-on-a-Local-Server)
