@@ -10,4 +10,4 @@ After choosing this command a list of possible plugins will be presented to you.
 ## Your First Run
 After installation I'm sure you wish to jump right in. Go ahead and open up your latest dazzling HTML creation. Once you've got that open press the keys *CTRL + ALT + V*. After pressing these keys, assuming you have it installed, Firefox should fire up with your page displayed. Congratulations!
 
-Next: [Configuring Browsers](wiki/Configuring-Browsers)
+Next: [Configuring Browsers](Configuring-Browsers)
