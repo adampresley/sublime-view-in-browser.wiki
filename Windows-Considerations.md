@@ -14,6 +14,8 @@ Here is a list of supported variables:
 
 Note that many of these are not terribly useful for determining browser location, unless you have decided to install Firefox in your My Music folder.
 
+See [Configuring Browsers](Configuring-Browsers) for more information.
+
 ## Local Server Configuration
 When configuring a project on Windows you may see paths in your project that look like this.
 
