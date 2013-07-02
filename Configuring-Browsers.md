@@ -33,3 +33,19 @@ By default the following browsers and installation locations are supported. This
     * Linux - System path
 * **chromium**
     * Linux - System path
+
+### Windows Considerations
+One of the things you may notice in the Windows configuration for Google Chrome ("**chrome**") is a variable in the command path that looks like: %Local AppData%. This is a reference to your Windows installation's AppData folder in your user profile directory. There is a variable there because this value will differ for each user on your computer, and Chrome installs to your AppData folder.
+
+Here is a list of supported variables:
+
+* AppData - Your main application data folder for your profile (usually roaming)
+* Personal - Your documents location
+* Desktop - The path to your Desktop location (may be unreliable)
+* Start Menu - The path to your Start Menu items location
+* Local AppData - Your local application data folder for your profile
+* My Video - Path to your videos location
+* My Pictures - Path to your pictures location
+* My Music - Path to your music location
+
+Note that many of these are not terribly useful for determining browser location, unless you have decided to install Firefox in your My Music folder.
