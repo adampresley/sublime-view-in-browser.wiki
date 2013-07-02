@@ -1,0 +1,1 @@
+By default the View In Browser plugin opens files in [Firefox](http://www.mozilla.org/en-US/firefox/). You can of course configure this to open in any browser of your choice. 
