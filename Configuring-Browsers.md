@@ -49,3 +49,5 @@ Here is a list of supported variables:
 * My Music - Path to your music location
 
 Note that many of these are not terribly useful for determining browser location, unless you have decided to install Firefox in your My Music folder.
+
+Next: [Viewing on a Local Server](Viewing-on-a-Local-Server)
