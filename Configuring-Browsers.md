@@ -38,62 +38,61 @@ By default the following browsers and installation locations are supported. This
 Provided along with the plugin is a default **View In Browser.sublime-settings** file which contains all the settings for the browsers listed above. That looks like this.
 
 ```javascript
-
 {
-	"supportedBrowsers": {
-		"firefox": [
-			{
-				"osname": "posix",
-				"platform": ".*",
-				"command": "firefox"
-			},
-			{
-				"osname": "nt",
-				"platform": "win32",
-				"command": "C:/Program Files (x86)/Mozilla Firefox/firefox.exe"
-			}
-		],
-		"safari": [
-			{
-				"osname": "posix",
-				"platform": "darwin",
-				"command": "open -a safari"
-			}
-		],
-		"iexplore": [
-			{
-				"osname": "nt",
-				"platform": "win32",
-				"command": "C:/Program Files/Internet Explorer/iexplore.exe"
-			}
-		],
-		"chrome": [
+   "supportedBrowsers": {
+      "firefox": [
+         {
+            "osname": "posix",
+            "platform": ".*",
+            "command": "firefox"
+         },
+         {
+            "osname": "nt",
+            "platform": "win32",
+            "command": "C:/Program Files (x86)/Mozilla Firefox/firefox.exe"
+         }
+      ],
+      "safari": [
+         {
+            "osname": "posix",
+            "platform": "darwin",
+            "command": "open -a safari"
+         }
+      ],
+      "iexplore": [
+         {
+            "osname": "nt",
+            "platform": "win32",
+            "command": "C:/Program Files/Internet Explorer/iexplore.exe"
+         }
+      ],
+      "chrome": [
       {
         "osname": "posix",
         "platform": "darwin",
         "command": "open -a \"/Applications/Google Chrome.app\""
       },
-			{
-				"osname": "posix",
-				"platform": "linux.*",
-				"command": "google-chrome"
-			},
-			{
-				"osname": "nt",
-				"platform": "win32",
-				"command": "%Local AppData%/Google/Chrome/Application/chrome.exe"
-			}
-		],
-		"chromium": [
-			{
-				"osname": "posix",
-				"platform": "linux.*",
-				"command": "chromium"
-			}
-		]
-	},
+         {
+            "osname": "posix",
+            "platform": "linux.*",
+            "command": "google-chrome"
+         },
+         {
+            "osname": "nt",
+            "platform": "win32",
+            "command": "%Local AppData%/Google/Chrome/Application/chrome.exe"
+         }
+      ],
+      "chromium": [
+         {
+            "osname": "posix",
+            "platform": "linux.*",
+            "command": "chromium"
+         }
+      ]
+   },
 
-	"selectedBrowser": "firefox"
+   "selectedBrowser": "firefox"
 }
 ```
 
