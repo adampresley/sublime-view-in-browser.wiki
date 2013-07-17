@@ -34,6 +34,73 @@ By default the following browsers and installation locations are supported. This
 * **chromium**
     * Linux - System path
 
+### Editing Supported Browsers
+Provided along with the plugin is a default **View In Browser.sublime-settings** file which contains all the settings for the browsers listed above. That looks like this.
+
+```javascript
+
+{
+	"supportedBrowsers": {
+		"firefox": [
+			{
+				"osname": "posix",
+				"platform": ".*",
+				"command": "firefox"
+			},
+			{
+				"osname": "nt",
+				"platform": "win32",
+				"command": "C:/Program Files (x86)/Mozilla Firefox/firefox.exe"
+			}
+		],
+		"safari": [
+			{
+				"osname": "posix",
+				"platform": "darwin",
+				"command": "open -a safari"
+			}
+		],
+		"iexplore": [
+			{
+				"osname": "nt",
+				"platform": "win32",
+				"command": "C:/Program Files/Internet Explorer/iexplore.exe"
+			}
+		],
+		"chrome": [
+      {
+        "osname": "posix",
+        "platform": "darwin",
+        "command": "open -a \"/Applications/Google Chrome.app\""
+      },
+			{
+				"osname": "posix",
+				"platform": "linux.*",
+				"command": "google-chrome"
+			},
+			{
+				"osname": "nt",
+				"platform": "win32",
+				"command": "%Local AppData%/Google/Chrome/Application/chrome.exe"
+			}
+		],
+		"chromium": [
+			{
+				"osname": "posix",
+				"platform": "linux.*",
+				"command": "chromium"
+			}
+		]
+	},
+
+	"selectedBrowser": "firefox"
+}
+```
+
+You might find that you need to modify the path to a browser, or even add a browser. To do this you must edit the **View In Browser.sublime-settings** file found in your User package directory (which you hopefully created at some point). If you do not recall this file please see the above section named **Creating the Settings File**. 
+
+For illustration purposes let's pretend you are changing the path to Chrome in Windows. You can copy the above settings in your user **View In Browser.sublime-settings** file and alter the path for the Chrome browser for Windows.
+
 ### Windows Considerations
 One of the things you may notice in the Windows configuration for Google Chrome ("**chrome**") is a variable in the command path that looks like: %Local AppData%. This is a reference to your Windows installation's AppData folder in your user profile directory. There is a variable there because this value will differ for each user on your computer, and Chrome installs to your AppData folder.
 
