@@ -6,7 +6,7 @@ For example if you are running a local web application on **http://localhost:808
 To use this feature you must have set up a Sublime Text project. If you are unsure about what projects are or how they work I recommend reading the [Sublime Text help page](http://www.sublimetext.com/docs/2/projects.html) regarding projects. Once you have a project set up you will need to configure it so that the View In Browser plugin knows about your local environment for this project.
 
 To start you must edit your project file. To do this select *Edit Project* under the *Project* menu. If you don't see this menu item then ensure you have the project open. View In Browser requires you to specify two settings.
-
+ok
 * **baseUrl** - The URL to prefix your files with
 * **basePath** - The path to where your site/application files live
 
