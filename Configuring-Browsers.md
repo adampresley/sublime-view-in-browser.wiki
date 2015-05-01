@@ -100,6 +100,46 @@ You might find that you need to modify the path to a browser, or even add a brow
 
 For illustration purposes let's pretend you are changing the path to Chrome in Windows. You can copy the above settings in your user **View In Browser.sublime-settings** file and alter the path for the Chrome browser for Windows.
 
+### Changing Browser for Right-Click -> View in Browser
+
+You might find that you need to modify the path to a browser, or even add a browser. To do this you must edit the **View In Browser.sublime-settings** file found in your User package directory (which you hopefully created at some point). If you do not recall this file please see the above section named **Creating the Settings File**. 
+
+For illustration purposes let's pretend you are changing the path to Chrome in Mac OS X. You can copy the below settings in your user **View In Browser.sublime-settings** file and alter the path for the Chrome browser for Mac.
+
+Enter the following code (This is for Mac OS X) 
+```javascript
+	"posix": {
+		"linux": {
+			"firefox": "firefox -new-tab",
+			"chrome": "google-chrome",
+			"chrome64": "google-chrome",
+			"chromium": "chromium"
+		},
+		"linux2": {
+			"firefox": "firefox -new-tab",
+			"chrome": "google-chrome",
+			"chrome64": "google-chrome",
+			"chromium": "chromium"
+		},
+		"darwin": {
+			"firefox": "open -a \"/Applications/Firefox.app\"",
+			"safari": "open -a \"/Applications/Safari.app\"",
+			"chrome": "open -a \"/Applications/Google Chrome.app\"",
+			"chrome64": "open -a \"/Applications/Google Chrome.app\""
+		}
+	},
+	"nt": {
+		"win32": {
+			"firefox": "C:\\Program Files (x86)\\Mozilla Firefox\\firefox.exe -new-tab",
+			"iexplore": "C:\\Program Files\\Internet Explorer\\iexplore.exe",
+			"chrome": "%Local AppData%\\Google\\Chrome\\Application\\chrome.exe",
+			"chrome64": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+		}
+	},
+
+	"browser": "chrome"
+}
+```
 ### Windows Considerations
 One of the things you may notice in the Windows configuration for Google Chrome ("**chrome**") is a variable in the command path that looks like: %Local AppData%. This is a reference to your Windows installation's AppData folder in your user profile directory. There is a variable there because this value will differ for each user on your computer, and Chrome installs to your AppData folder.
 
