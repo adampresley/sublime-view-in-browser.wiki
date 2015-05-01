@@ -108,7 +108,8 @@ For illustration purposes let's pretend you are changing the path to Chrome in M
 
 Enter the following code (This is for Mac OS X) 
 ```javascript
-	"posix": {
+{	
+"posix": {
 		"linux": {
 			"firefox": "firefox -new-tab",
 			"chrome": "google-chrome",
